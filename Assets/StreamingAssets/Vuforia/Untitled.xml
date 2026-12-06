@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+<Tracking>
+<ModelTarget name="Untitled" motionHint="adaptive" trackingMode="car" optimizeTrackingFor="default"/>
+
+</Tracking>
+
+<Assembly name="Untitleds_assembly" assemblyId="97f3d4f03106470086a201c9490ddcce">
+<Part name="Untitled" translation="0 0 0" rotation="AD: 0 0 1 0"/>
+<EntryPoint name="GuideView_0000" translation="0.0069118 0.0133619 0.079673" rotation="AD: 1 0.00423769 -0.0418524 191.553" trained="no">
+
+</EntryPoint>
+
+</Assembly>
+
+</QCARConfig>

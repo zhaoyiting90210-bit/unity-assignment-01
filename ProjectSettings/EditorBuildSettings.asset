@@ -5,9 +5,19 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/SampleScene.unity
     guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 0
+    path: Assets/peek/scenes/final010.unity
+    guid: 1e3e1947922597b4dbf8e4119348e5a8
+  - enabled: 1
+    path: Assets/peek/scenes/final012_PEEK_Integration.unity
+    guid: 5289533df33ee4f4280685b6b1035f71
   m_configObjects:
+    UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: a5f347aad1380f84b92fbba14c55a373, type: 2}
+    UnityEditor.XR.ARKit.ARKitSettings: {fileID: 11400000, guid: 9ae4b78adbb486943a74d3a030810251, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: 3f7bd49411993b94a91b022e7b3bae5a, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 450d8feb132ccd545987ecef9e8d7e08, type: 2}
   m_UseUCBPForAssetBundles: 0

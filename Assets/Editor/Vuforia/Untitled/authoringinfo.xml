@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARInfo>
+<TargetSet version="27.0" toolVersion="11.4.4">
+<ModelTarget name="Untitled" targetId="7d0d953725274151b20d418fd6d43f17" version="14.0" toolVersion="11.4.4" bbox="-0.0159105 -0.000313419 -0.0156082 0.016244 0.0302888 0.0117973" upVector="0 1 0" previewImage="7d0d953725274151b20d418fd6d43f17_preview.jpg"/>
+
+</TargetSet>
+
+<Assembly name="Untitleds_assembly" assemblyId="97f3d4f03106470086a201c9490ddcce">
+<Part name="Untitled" translation="0 0 0" rotation="AD: 0 0 1 0"/>
+<EntryPoint name="GuideView_0000" translation="0.0069118 0.0133619 0.079673" rotation="AD: 1 0.00423769 -0.0418524 191.553" image="Untitled_GuideView_0000.png" trained="no">
+
+</EntryPoint>
+
+</Assembly>
+
+</QCARInfo>
