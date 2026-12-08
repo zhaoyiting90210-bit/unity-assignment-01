@@ -27,7 +27,7 @@ MonoBehaviour:
     m_SpecifySize: 1
     m_Name: PEEK_Phone_Lock
     m_Texture: {fileID: 0}
-    m_MovingImageType: 0
+    m_MovingImageType: 1
   - m_SerializedGuid:
       m_GuidLow: 5452777176907946108
       m_GuidHigh: 9593775110063198337
@@ -38,5 +38,5 @@ MonoBehaviour:
     m_SpecifySize: 1
     m_Name: BoxTop_Tracking
     m_Texture: {fileID: 0}
-    m_MovingImageType: 0
+    m_MovingImageType: 1
   m_MovingImageType: 0
